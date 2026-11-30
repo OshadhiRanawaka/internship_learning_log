@@ -10,7 +10,8 @@ Continuing my internship at ProLab R, I moved on to **Chapter 2** of the **Googl
 ## Daily Progress Log
 
 **Monday - 09.11.2026**
-- Started the topic **Functions**
+- Completed the Chapter Lab test and Quiz of **Chapter 1: Introduction to Python**
+- Started the topic **Functions** in **Chapter 2: Functions and Conditional Statements**
 - Learned **how to define functions**:
   - Functions are **reusable blocks of code** designed to perform specific tasks
   - Defined with the `def` keyword, the function name, parameters in parentheses, and a colon, with an **indented body**
